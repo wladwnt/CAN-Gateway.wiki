@@ -6,5 +6,6 @@
 * [Software flashen](CAN-Gateway-Software-flashen)
 * [Unterstützte Geräte](Unterstützte-Geräte)
 * [Nicht unterstützte Geräte](Nicht-Unterstützte-Geräte)
+* [DEMO Version](Demo-Version-Deutsch)
 
 [English Wiki](English-Wiki)
