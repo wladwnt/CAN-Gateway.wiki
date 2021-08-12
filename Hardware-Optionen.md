@@ -31,4 +31,4 @@ Nachteile von ESP32-EVB(-EA) Board im Vergleich zu CAN-Gateway Board V5:
 * Externe Stromversorgung notwendig, keine Versorgung über Hoval CAN-Bus
 * Keine Option für BG02E Interface (für viele nicht relevant)
 
-<img src="olimex_as_cangw.jpg" width="500" />
+<img src="https://github.com/wladwnt/CAN-Gateway/blob/master/onOlimexBoard/olimex_as_cangw.jpg" width="500" />
