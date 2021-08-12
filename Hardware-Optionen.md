@@ -2,7 +2,7 @@
 
 CAN-Gateway Software läuft auf einem speziellen Mikrocontroller-Board. Dabei gibt es zwei Optionen:
 
-* [CAN-Gateway Board V5](#CAN-Gateway-Board-V5)
+* [CAN-Gateway Board V5](#can-gateway-board-v5)
 * [Olimex ESP32-EVB(-EA) Board](#Olimex-ESP32-EVB(-EA)-Board)
 
 ## CAN-Gateway Board V5
