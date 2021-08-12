@@ -7,7 +7,7 @@ CAN-Gateway Software läuft auf einem speziellen Mikrocontroller-Board. Dabei gi
 
 ## CAN-Gateway Board V5
 
-Das ist ein von mir entwickleltes Board, speziell für CAN-Gateway Software.
+Das ist ein von mir entwickeltes Board, speziell für CAN-Gateway Software.
 
 Aktuell verkaufe ich  für **129 €** mein zweites CAN-Gateway, vollständig aufgebaut und mit Vollversion der Software hier: [zu Ebay Kleinanzeigen](https://www.ebay-kleinanzeigen.de/s-anzeige/can-gateway-hoval-toptronic-r-tte-geraete-in-smarthome-connect/1799131510-168-16390) oder einfach mich kontaktieren: cangateway@gmx.de
 
