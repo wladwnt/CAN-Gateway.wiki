@@ -4,5 +4,7 @@
 * [Welche Hardware brauche ich?](Hardware-Optionen)
 * [Inbetriebnahme](Inbetriebnahme)
 * [Software flashen](CAN-Gateway-Software-flashen)
+* [Unterstützte Geräte](Unterstützte-Geräte)
+* [Nicht unterstützte Geräte](Nicht-Unterstützte-Geräte)
 
 [English Wiki](English-Wiki)
