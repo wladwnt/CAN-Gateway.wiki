@@ -14,6 +14,8 @@ CAN-Gateway ist für die Kommunikation mit der Geräten neuester Generation „T
     * Datenspeicherung flexibel einstellbar
     * Verschiedene Datenformate
 
+Mit dem CAN-Gateway können Sie gleichzeitig bis zu 40 Parameter in Ihren Hoval Geräten überwachen und steuern.
+
 Mehr Details findet man in [Bedienungsanleitung.pdf](https://raw.githubusercontent.com/wladwnt/CAN-Gateway/master/Bedienungsanleitung.pdf)
 
 <img src="https://github.com/wladwnt/CAN-Gateway/blob/master/img/cangw_1.jpg" width="500" />
