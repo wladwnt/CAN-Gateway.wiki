@@ -2,7 +2,7 @@
 
 ## unter Windows
 
-Der einfachste wWeg ist CAN-Gateway Flasher (basiert auf ESPHome Flasher) zu veerwenden:
+Der einfachste Weg ist CAN-Gateway Flasher (basiert auf ESPHome Flasher) zu verwenden:
 
 1) [CANGateway_Flasher.exe](https://raw.githubusercontent.com/wladwnt/CAN-Gateway/master/Software/Version28/CANGateway-Flasher.exe) herunterladen
 2) USB Treiber für CAN-Gateway / Olimex Board installieren (CP210x or CH340, Details in [Bedienungsanleitung.pdf](https://github.com/wladwnt/CAN-Gateway/blob/master/Bedienungsanleitung.pdf))
@@ -17,3 +17,6 @@ Sie können z.B. den Service https://opentip.kaspersky.com/ nutzen um die Datei 
 Sie können auch eine installierbare Version [CANGatewayFlasherSetup.exe](https://raw.githubusercontent.com/wladwnt/CAN-Gateway/master/Software/Version28/CANGatewayFlasherSetup.exe) ausprobieren, diese wird von Antivirus Programmen seltener als Malware eingestufft.
 
 3) Sie müssen Internet Zugang haben um CANGateway_Flasher.exe zu verwendet, weil er die notwendigen Firmware Dateien vom Github runterlädt.
+
+## unter Windows, MacOS, Linux
+Sie können ESP32 Downlaoder von Espressif oder esptool verwenden. Details dazu in [Bedienungsanleitung.pdf](https://github.com/wladwnt/CAN-Gateway/blob/master/Bedienungsanleitung.pdf)
