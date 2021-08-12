@@ -2,17 +2,17 @@
 
 CAN-Gateway ist für die Kommunikation mit der Geräten neuester Generation „TopTronic® E“ der Firma Hoval AG entwickelt. Es erlaubt:
 1. **Die Geräte in das Hausautomatisierungssystem einzubinden (z.B.Home Assistant, ioBroker, OpenHAB, Domoticz, Loxone etc.).** Unterstützte Protokolle / Features:
-* MQTT Protokoll
-* REST API
-* Modbus TCP
-* Home Assistant MQTT Auto Discovery
+    * MQTT Protokoll
+    * REST API
+    * Modbus TCP
+    * Home Assistant MQTT Auto Discovery
 
 2. **Die Geräte von überall online über die dazugehörige <a href='https://play.google.com/store/apps/details?id=com.wladwnt.myhome_for_hoval_devices'>Android App</a> zu steuern und die aktuellen Daten auszulesen.** Features:
-* Verschlüsselte End-to-End Verbindung über Internet.
-* Kein Cloud/Server dazwischen: App greift direkt auf Ihr System zu. Daher sehr schnell.
+    * Verschlüsselte End-to-End Verbindung über Internet.
+    * Kein Cloud/Server dazwischen: App greift direkt auf Ihr System zu. Daher sehr schnell.
 3. **Daten Loggen und auf eine SD-Karte zu speichern, z.B. für System- oder Fehleranalyse.** Features:
-* Datenspeicherung flexibel einstellbar
-* Verschiedene Datenformate
+    * Datenspeicherung flexibel einstellbar
+    * Verschiedene Datenformate
 
 Mehr Details findet man in [Bedienungsanleitung.pdf](https://raw.githubusercontent.com/wladwnt/CAN-Gateway/master/Bedienungsanleitung.pdf)
 
