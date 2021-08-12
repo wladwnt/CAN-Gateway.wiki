@@ -1,0 +1,34 @@
+# Hardware options
+
+CAN-Gateway sofware is running on a special microcontroller board. Thereby there are two options:
+
+* [CAN-Gateway Board V5](#can-gateway-board-v5)
+* [Olimex ESP32-EVB(-EA) Board](#olimex-esp32-evb-ea-board)
+
+## CAN-Gateway Board V5
+
+This board is specially developed for CAN-Gateway software.
+
+Currently I am selling my second CAN-Gateway board including full SW version for **129 €**: [zu Ebay Kleinanzeigen](https://www.ebay-kleinanzeigen.de/s-anzeige/can-gateway-hoval-toptronic-r-tte-geraete-in-smarthome-connect/1799131510-168-16390) or just contact me via cangateway@gmx.de
+
+<img src="https://github.com/wladwnt/CAN-Gateway/blob/master/KiCAD/Version5/HW_V5_Pic.jpg" width="500" />
+
+Schematics / layout: [CAN-Gatewax HW V5](https://github.com/wladwnt/CAN-Gateway/tree/master/KiCAD/Version5)
+
+## Olimex ESP32-EVB(-EA) Board
+
+CAN-Gateway software can be installed (flashed) on ESP32-EVB(-EA) board from Olimex.
+You can by ESP32-EVB(-EA) board from [Olimex](https://www.olimex.com/Products/IoT/ESP32/ESP32-EVB/open-source-hardware) and then install the demo version of CAN-Gateway software by yourself.
+
+Advantages of ESP32-EVB(-EA) board compared to CAN-Gateway board v5:
+* Ethernet (LAN) as an alternative to WiFi (initial configuration is always via WiFi, but then you can switch to ethernet/LAN)
+* **-EA** version with external WiFi antenna
+* Metal box is available from Olimex for **-EA** version
+
+Drawbacks of ESP32-EVB(-EA) board compared to CAN-Gateway board v5:
+* No RJ45 connectors for Hoval CAN-Bus, only screw terminals
+* SD-Card: no automatic mount/unmount on insert
+* External power source is required, no option for power supply by Hoval CAN-Bus
+* No BG02E interface option (not relevant for most of the users)
+
+<img src="https://github.com/wladwnt/CAN-Gateway/blob/master/onOlimexBoard/olimex_as_cangw.jpg" width="500" />
