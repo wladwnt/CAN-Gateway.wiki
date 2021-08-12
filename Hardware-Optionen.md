@@ -17,8 +17,8 @@ Schaltplan/Layout hier: [CAN-Gatewax HW V5](https://github.com/wladwnt/CAN-Gatew
 
 ## Olimex ESP32-EVB(-EA) Board
 
-CAN-Gateway SOftware can be installed on ESP32-EVB(-EA) board from Olimex.
-You can buy ESP32-EVB(-EA) board from [Olimex](https://www.olimex.com/Products/IoT/ESP32/ESP32-EVB/open-source-hardware)
+CAN-Gateway Software kann auf einem ESP32-EVB(-EA) Board von Olimex installiert werden.
+Sie können ESP32-EVB(-EA) Board von [Olimex](https://www.olimex.com/Products/IoT/ESP32/ESP32-EVB/open-source-hardware) erwerben und darauf selbst die DEMO Version des CAN-Gateways installieren.
 
 Vorteile of ESP32-EVB(-EA) Board im Vergleich zu CAN-Gateway Board V5:
 * Ethernet (LAN) als Alternative zu WLAN verfügbar (initiale Konfiguration ist immer über WLAN, man kann aber später auf LAN umschalten)
