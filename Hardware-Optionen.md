@@ -16,3 +16,19 @@ Aktuell verkaufe ich  für **129 €** mein zweites CAN-Gateway, vollständig au
 Schaltplan/Layout hier: [CAN-Gatewax HW V5](https://github.com/wladwnt/CAN-Gateway/tree/master/KiCAD/Version5)
 
 ## Olimex ESP32-EVB(-EA) Board
+
+CAN-Gateway SOftware can be installed on ESP32-EVB(-EA) board from Olimex.
+You can buy ESP32-EVB(-EA) board from [Olimex](https://www.olimex.com/Products/IoT/ESP32/ESP32-EVB/open-source-hardware)
+
+Vorteile of ESP32-EVB(-EA) Board im Vergleich zu CAN-Gateway Board V5:
+* Ethernet (LAN) als Alternative zu WLAN verfügbar (initiale Konfiguration ist immer über WLAN, man kann aber später auf LAN umschalten)
+* **-EA** Version mit externer WLAN Antenne
+* Metallisches Gehäuse von Olimex ist für **-EA** Version verfügbar
+
+Nachteile von ESP32-EVB(-EA) Board im Vergleich zu CAN-Gateway Board V5:
+* keine RJ45 Schnittstellen für Hoval CAN-Bus, nur Schraubklemmen
+* SD-Karte: kein automatisches Montieren beim Einstecken
+* Externe Stromversorgung notwendig, keine Versorgung über Hoval CAN-Bus
+* Keine Option für BG02E Interface (für viele nicht relevant)
+
+<img src="olimex_as_cangw.jpg" width="500" />
