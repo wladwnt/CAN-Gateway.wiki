@@ -9,4 +9,5 @@ Empfohlen wird folgende Vorgehensweise:
 6. Sie können nun Ihren Internet Browser öffnen und zu der ermittelten IP Adresse gehen.
 7. Als nächstes könen Sie CAN-GAteway dann vom USB trennen und an Ihre Hoval Geräte anschliessen um alles weitere zu konfigurieren.
 
+Mehr Details findet man in [Bedienungsanleitung.pdf](https://github.com/wladwnt/CAN-Gateway/blob/master/Bedienungsanleitung.pdf)
  
