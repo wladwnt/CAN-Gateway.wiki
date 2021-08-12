@@ -1,7 +1,7 @@
 Folgende Geräte werden unterstützt, falls sie "ToopTronic E&reg;" Regler haben:
 
 <details open>
-<summary>Unterstützte Geräte (Beispiele, die LIste ist nicht vollständig)</summary>
+<summary>Unterstützte Geräte (Beispiele, die Liste ist nicht vollständig)</summary>
 <br> HomeVent&reg; comfort FR (201-301) (all with "1" at the end of the model number)
 <br> HomeVent&reg; comfort FRT (251-451) (all with "1" at the end of the model number)
 <br> All following devices with TopTronic E&reg; controller:
