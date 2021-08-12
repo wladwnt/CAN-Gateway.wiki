@@ -1,0 +1,22 @@
+# About CAN-Gateway
+
+CAN-Gateway is developed for the communication with „TopTronic® E“ devices manufactured by Hoval AG. With CAN-Gateway you can:
+1. **Integrate your Hoval diveces into your home automation system (Home Assistant, ioBroker, OpenHAB, Domoticz, Loxone etc.).** Supported protocolls / features:
+    * MQTT Protokoll
+    * REST API
+    * Modbus TCP
+    * Home Assistant MQTT Auto Discovery
+2. **Observe and control your Hoval devices online from anywhere using the <a href='https://play.google.com/store/apps/details?id=com.wladwnt.myhome_for_hoval_devices'>Android app</a>.** Features:
+    * Encrypted end-to-end communication via internet.
+    * No cloud/server in-between: the app connects directly to your system. Therefore, it is extremly fast.
+3. **Log data to the SD-Card, for example to analyse them later or to search for error sources.** Features:
+    * Data storage can be configured flexibly
+    * Different data format options
+
+Using CAN-Gateway you can observe and control at the same time up to 40 different parameters of your Hoval devices.
+
+More info in detailed operating manual: [Operating_manual.pdf](https://raw.githubusercontent.com/wladwnt/CAN-Gateway/master/Operating_manual.pdf)
+
+<img src="https://github.com/wladwnt/CAN-Gateway/blob/master/img/cangw_1.jpg" width="500" />
+
+TopTronic® E is a registered trademark of Hoval AG
