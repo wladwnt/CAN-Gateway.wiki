@@ -13,7 +13,7 @@
 * [How does it work?](How-does-CAN-Gateway-work)
 * [Hardware options](Hardware-Options)
 * [First usage](First-Usage)
-* [How to flash the software](CAN-Gateway-Software-flash)
+* [How to flash the software](Flash-CAN-Gateway-Software)
 * [Supported devices](Supported-Devices)
 * [NOT supported devices](Unsupported-Devices)
 * [Limitations of the demo version](Demo-Version)
