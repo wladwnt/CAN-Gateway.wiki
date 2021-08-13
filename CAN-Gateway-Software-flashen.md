@@ -1,5 +1,7 @@
 # CAN-Gateway Software flashen
 
+Wewnn man ein CAN-Gateway Board selbst aufgebaut oder ein Olimex ESP32-EVB Board erworben hat und möchste darauf eine Demo-Version der CAN-Gateway Software flashen, dann geht man wie folgt vor:
+
 ## unter Windows
 
 Der einfachste Weg ist CAN-Gateway Flasher (basiert auf ESPHome Flasher) zu verwenden:
