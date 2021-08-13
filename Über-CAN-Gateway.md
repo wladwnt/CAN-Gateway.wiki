@@ -1,4 +1,4 @@
-# Wofür braucht man CAN-Gateway?
+# Was ist CAN-Gateway?
 
 CAN-Gateway ist für die Kommunikation mit der Geräten neuester Generation „TopTronic® E“ der Firma Hoval AG entwickelt. Es erlaubt:
 1. **Die Geräte in das Hausautomatisierungssystem einzubinden (z.B.Home Assistant, ioBroker, OpenHAB, Domoticz, Loxone etc.).** Unterstützte Protokolle / Features:
