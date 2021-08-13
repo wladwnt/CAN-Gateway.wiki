@@ -1,6 +1,7 @@
 # Inbetriebnahme
 
-Empfohlen wird folgende Vorgehensweise:
+Wenn man bereits ein CAN-Gateway Board oder ein Olimex ESP32-EVB(-EA) Board mit installierter CAN-Gateway Software hat und möchte es in Betrieb nehmen,
+ist folgende Vorgehensweise empfohlen:
 1. CAN-Gateway über Micro-USB Buchse mit dem Strom versorgen, z.B. an ein PC/Laptop USB Port oder ein USB Netzteil anschliessen.
 2. Im initialen Zustand wenn CAN-Gateway gestartet wird, erzeugt er einen WLAN Zugangspunkt (Access Point). Man muss ein PC/Laptop/Tablett mit diesem WLAN verbinden (WLAN Name: cangateway, Netzwerkschlüssel: 000999555), dann einen Internet Browser öffnen und zu Adresse http://192.168.1.1 gehen (wenn es nicht automatisch passiert).
 3. Es öffnet sich der WEB-Interface vom CAN-Gateway. Klicken Sie auf „_Einstellungen_“ und lesen Sie dann aufmerksam die Nutzungsbestimmungen. Sind Sie damit einverstanden, können Sie auf „Ich akzeptiere diese Bedingungen und möchte weiter zu Einstellungen gehen.“ klicken.
