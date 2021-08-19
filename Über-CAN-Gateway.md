@@ -7,7 +7,7 @@ CAN-Gateway ist für die Kommunikation mit der Geräten neuester Generation „T
     * Modbus TCP
     * Home Assistant MQTT Auto Discovery
 
-2. **Die Geräte von überall online über die dazugehörige <a href='https://play.google.com/store/apps/details?id=com.wladwnt.myhome_for_hoval_devices'>Android App</a> zu steuern und die aktuellen Daten auszulesen.** Eigenschaften:
+2. **Die Geräte von überall online über die dazugehörige <a href='https://play.google.com/store/apps/details?id=com.wladwnt.myhome_for_hoval_devices'>Android App</a> / [Windows x64 App](https://raw.githubusercontent.com/wladwnt/CAN-Gateway/master/App/WindowsApp/MyHomeAppSetup_Windows10_x64_v1.1.0.exe) zu steuern und die aktuellen Daten auszulesen.** Eigenschaften:
     * Verschlüsselte End-to-End Verbindung über Internet.
     * Kein Cloud/Server dazwischen: App greift direkt auf Ihr System zu. Daher sehr schnell.
 3. **Daten zu loggen und auf eine SD-Karte zu speichern, z.B. für System- oder Fehleranalyse.** Eigenschaften:
