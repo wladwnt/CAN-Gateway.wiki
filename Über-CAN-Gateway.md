@@ -20,4 +20,6 @@ Mehr Details findet man in [Bedienungsanleitung.pdf](https://raw.githubuserconte
 
 <img src="https://github.com/wladwnt/CAN-Gateway/blob/master/img/cangw_1.jpg" width="500" />
 
-TopTronic® E ist die geschützte und eingetragene Marke der Firma Hoval AG
+(*) TopTronic® E ist die geschützte und eingetragene Marke der Firma Hoval AG
+
+(**) Für ein Zugriff über Internet muss Ihr Hausnetz eine öffentliche IPv4 Adresse (dynamisch ider statisch) besitzen. Es gibt mittlerweile einige Internet Provider, die standartmäßig nur ein sogenannates Dual-Stack **Light** anbieten (z.B. Vodafone/Kabel Deutschland, Unitymedia). In diesem Fall kann man nicht ohen Weiteres eine Verbindung vom Android/Windows App zu CAN-Gateway aufbauen. Erfahrungsgemäß kann man aber um die Aktivierung des Dual Stacks **Full** bitten.
