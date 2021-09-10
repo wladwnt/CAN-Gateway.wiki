@@ -6,6 +6,7 @@ CAN-Gateway is developed for the communication with „TopTronic® E“ devices 
     * REST API
     * Modbus TCP
     * Home Assistant MQTT Auto Discovery
+    * KNX IP multicast (experimental, not much tested yet)
 2. **Observe and control your Hoval devices online from anywhere using the <a href='https://play.google.com/store/apps/details?id=com.wladwnt.myhome_for_hoval_devices'>Android app</a> / [Windows x64 App](https://raw.githubusercontent.com/wladwnt/CAN-Gateway/master/App/WindowsApp/MyHomeAppSetup_Windows10_x64_v1.1.0.exe)  (\**).** Features:
     * Encrypted end-to-end communication via internet.
     * No cloud/server in-between: the app connects directly to your system. Therefore, it is extremly fast.
