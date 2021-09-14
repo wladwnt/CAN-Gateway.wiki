@@ -17,18 +17,19 @@ Schaltplan/Layout hier: [CAN-Gatewax HW V5](https://github.com/wladwnt/CAN-Gatew
 
 ## Olimex ESP32-EVB(-EA) Board
 
-CAN-Gateway Software kann auf einem ESP32-EVB(-EA) Board von Olimex installiert werden.
+CAN-Gateway Software kann auf einem ESP32-EVB(-EA) Board von Olimex installiert werden. Funktionsumfang ist dann identisch zu CAN-Gateway Board V5.
 Sie können ESP32-EVB(-EA) Board von [Olimex](https://www.olimex.com/Products/IoT/ESP32/ESP32-EVB/open-source-hardware) erwerben und darauf selbst die DEMO Version des CAN-Gateways installieren.
 
 Vorteile of ESP32-EVB(-EA) Board im Vergleich zu CAN-Gateway Board V5:
 * Ethernet (LAN) als Alternative zu WLAN verfügbar (initiale Konfiguration ist immer über WLAN, man kann aber später auf LAN umschalten)
 * **-EA** Version mit externer WLAN Antenne
-* Metallisches Gehäuse von Olimex ist für **-EA** Version verfügbar
+* Metallisches Gehäuse von Olimex ist für **-EA** Version verfügbar (-EA Version mit dem Gehäuse kosten aber auch einiges mehr).
 
 Nachteile von ESP32-EVB(-EA) Board im Vergleich zu CAN-Gateway Board V5:
 * keine RJ45 Schnittstellen für Hoval CAN-Bus, nur Schraubklemmen
-* SD-Karte: kein automatisches Montieren beim Einstecken
-* Externe Stromversorgung notwendig, keine Versorgung über Hoval CAN-Bus
+* SD-Karte: kein zuverlässiges automatisches Montieren beim Einstecken (man kann aber immer manuell machen, nach Reboot ist auch immer automatisch)
+* Externe Stromversorgung notwendig, keine Versorgung über Hoval CAN-Bus (5V/1A USB Netzteil reicht aber aus)
 * Keine Option für BG02E Interface (für viele nicht relevant)
+* Boardinterne CAN-Terminierung nur mit einem Lötkolben (Lötpunkt schliessen), kein einfaches Jumper (braucht man allerdings meistens nicht)
 
 <img src="https://github.com/wladwnt/CAN-Gateway/blob/master/onOlimexBoard/olimex_as_cangw.jpg" width="500" />
