@@ -27,8 +27,9 @@ Advantages of ESP32-EVB(-EA) board compared to CAN-Gateway board v5:
 
 Drawbacks of ESP32-EVB(-EA) board compared to CAN-Gateway board v5:
 * No RJ45 connectors for Hoval CAN-Bus, only screw terminals
-* SD-Card: no automatic mount/unmount on insert
-* External power source is required, no option for power supply by Hoval CAN-Bus
+* SD-Card: no reliable automatic mount/unmount on insert (but can be done manually, after reset is always automatically)
+* External power source is required, no option for power supply by Hoval CAN-Bus (5V/1A USB power supply does the job)
 * No BG02E interface option (not relevant for most of the users)
+* nu jumper for CAN terminating resistance, soldering iron would be required, but is not needed in most cases
 
 <img src="https://github.com/wladwnt/CAN-Gateway/blob/master/onOlimexBoard/olimex_as_cangw.jpg" width="500" />
