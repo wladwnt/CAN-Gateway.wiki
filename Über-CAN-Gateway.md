@@ -6,7 +6,7 @@ CAN-Gateway ist für die Kommunikation mit der Geräten neuester Generation „T
     * REST API
     * Modbus TCP
     * Home Assistant MQTT Auto Discovery
-    * KNX IP multicast (experimentell, bisher wenige Tests)
+    * KNX IP Multicast/Routing (kein Tunneling)
 
 2. **Die Geräte von überall online über die dazugehörige <a href='https://play.google.com/store/apps/details?id=com.wladwnt.myhome_for_hoval_devices'>Android App</a> / [Windows x64 App](https://raw.githubusercontent.com/wladwnt/CAN-Gateway/master/App/WindowsApp/MyHomeAppSetup_Windows10_x64_v1.1.0.exe) zu steuern und die aktuellen Daten auszulesen (\**).** Eigenschaften:
     * Verschlüsselte End-to-End Verbindung über Internet.
