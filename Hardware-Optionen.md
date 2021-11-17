@@ -1,15 +1,16 @@
 # Hardware Optionen
 
-CAN-Gateway Software läuft auf einem speziellen Mikrocontroller-Board. Dabei gibt es zwei Optionen:
+CAN-Gateway Software läuft auf einem speziellen Mikrocontroller-Board. Dabei gibt es drei Optionen:
 
-* [CAN-Gateway Board V5](#can-gateway-board-v5)
+* Empfohlen: [CAN-Gateway development board](http://wled.shop/wp-content/uploads/2021/11/CAN_Gateway_Nutzungsinformationen.pdf), zu kaufen z.B. bei [WLED SHOP](https://wled.shop/produkt/wladis-can-gateway/) für 45,90 € (inkl. Gehäuse) zzgl. Versand
+* [CAN-Gateway Board V5](#can-gateway-board-v5) zum selber bauen
 * [Olimex ESP32-EVB(-EA) Board](#olimex-esp32-evb-ea-board)
 
+## CAN-Gateway development board
+
+Das ist die empfohlene Variante. [Hier findet man das Produktdatenblatt](http://wled.shop/wp-content/uploads/2021/11/CAN_Gateway_Nutzungsinformationen.pdf). Die CAN-Gateway Software kann auf diesem Board sehr leicht mit weniger klicks ohne spezielle Kenntnisse installiert werden. Hat Ethernet Schnittstelle, "Plug-and-Play" CAN RJ45 Schnitsttellen, Gehäuse. Nur Vorteile :)
+
 ## CAN-Gateway Board V5
-
-Das ist ein von mir entwickeltes Board, speziell für CAN-Gateway Software.
-
-Aktuell verkaufe ich  für **129 €** mein zweites CAN-Gateway, vollständig aufgebaut und mit Vollversion der Software hier: [zu Ebay Kleinanzeigen](https://www.ebay-kleinanzeigen.de/s-anzeige/can-gateway-hoval-toptronic-r-tte-geraete-in-smarthome-connect/1799131510-168-16390) oder einfach mich kontaktieren: cangateway@gmx.de
 
 <img src="https://github.com/wladwnt/CAN-Gateway/blob/master/KiCAD/Version5/HW_V5_Pic.jpg" width="500" />
 
