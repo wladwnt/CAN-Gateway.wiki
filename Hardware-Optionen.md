@@ -8,7 +8,7 @@ CAN-Gateway Software läuft auf einem speziellen Mikrocontroller-Board. Dabei gi
 
 ## CAN-Gateway development board
 
-Das ist die empfohlene Variante. [Hier findet man das Produktdatenblatt](http://wled.shop/wp-content/uploads/2021/11/CAN_Gateway_Nutzungsinformationen.pdf). Die CAN-Gateway Software kann auf diesem Board sehr leicht mit weniger klicks ohne spezielle Kenntnisse installiert werden. Hat Ethernet Schnittstelle, "Plug-and-Play" CAN RJ45 Schnitsttellen, Mikro-SD Slot, USB interface, Gehäuse, DIP-Switch für CAN-Terminierung. Also nur Vorteile :)
+Das ist die empfohlene Variante. [Hier findet man das Produktdatenblatt](http://wled.shop/wp-content/uploads/2021/11/CAN_Gateway_Nutzungsinformationen.pdf). Die CAN-Gateway Software kann auf diesem Board sehr leicht mit weniger Klicks ohne spezielle Kenntnisse installiert werden. Hat Ethernet Schnittstelle, "Plug-and-Play" CAN RJ45 Schnittstellen, Mikro-SD Slot, USB Interface, Gehäuse, DIP-Switch für CAN-Terminierung. Also nur Vorteile :)
 
 ## CAN-Gateway Board V5
 
