@@ -1,4 +1,4 @@
-CAN-Gateway ist ein Projekt aus Do-It-Yourself Bereich, deswegen gibt es kein fertiges CAN-Gateway Gerät. Sie können aber sich ein bauen. Am einfachsten (ohne spezielle Kentnisse) geht es wie folgt:
+CAN-Gateway ist ein Projekt aus Do-It-Yourself Bereich, deswegen gibt es kein fertiges CAN-Gateway Gerät. Sie können aber sich ein bauen. Am einfachsten (ohne spezielle Kenntnisse) geht es wie folgt:
 1) [CAN-Gateway development board](http://wled.shop/wp-content/uploads/2021/11/CAN_Gateway_Nutzungsinformationen.pdf) bei [WLED SHOP](https://wled.shop/produkt/wladis-can-gateway/) kaufen. Kostet 45,90 € + Versand.
 2) Sobald das Board geliefert ist, über USB Schnittstelle mit Strom versorgen (5V/1A Ladegerät oder am PC/Laptop).
 3) CAN-Gateway development Board erzeugt ein Access Point mit dem Namen "cangateway" und Password "000999555". 
