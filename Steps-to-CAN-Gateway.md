@@ -1,8 +1,8 @@
 CAN-Gateway is a Do-It-Yourself project. Therefore, there is no ready-made CAN gateway device. But you can build one. The easiest way (without special knowledge) is as follows:
-1) Buy [CAN-Gateway development board] (http://wled.shop/wp-content/uploads/2021/11/CAN_Gateway_Nutzungsinformationen.pdf) at [WLED SHOP] (https://wled.shop/produkt/wladis- can-gateway /). It costs € 45.90 + shipping.
+1) Buy [CAN-Gateway development board](http://wled.shop/wp-content/uploads/2021/11/CAN_Gateway_Nutzungsinformationen.pdf) at [WLED SHOP](https://wled.shop/produkt/wladis-can-gateway/). It costs € 45.90 + shipping.
 2) As soon as the board is delivered, supply it with power via the USB interface (5V / 1A charger or on a PC / laptop).
 3) CAN-Gateway development board creates an access point with the name "cangateway" and password "000999555".
 4) Connect the PC / laptop to this access point. The WEB interface of the board will open automatically. Here you can read off the WiFI MAC address of teh board. You will need it in the next step.
 5) Buy CAN-Gateway software in [MyHome-Control hhop] (https://shop.myhome-control.de). It costs € 119.0. In order to receive the software, you have to send the MAC address determined in the previous step to the seller by email. You will then get a .bin file. You can install this on the CAN-Gateway development board in the next step.
 6) Supply the CAN-Gateway development board with power again via the USB interface (5V / 1A charger or on the PC / laptop). As usual, the CAN-Gateway development board creates an access point with the name "cangateway" and password "000999555". Connect the PC / laptop to this access point. You can now load the received .bin file onto the CAN-Gateway via the WEB interface.
-7) Done! Now you can start with the [first commissioning of the CAN gateways](https://github.com/wladwnt/CAN-Gateway/wiki/First-Usage)
+7) Done! Now you can start with the [first commissioning of the CAN-Gateway](https://github.com/wladwnt/CAN-Gateway/wiki/First-Usage)
