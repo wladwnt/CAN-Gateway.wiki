@@ -1,8 +1,8 @@
 CAN-Gateway ist ein Projekt aus Do-It-Yourself Bereich, deswegen gibt es kein fertiges CAN-Gateway Gerät. Sie können aber sich ein bauen. Am einfachsten (ohne spezielle Kenntnisse) geht es wie folgt:
-1) [CAN-Gateway development board](http://wled.shop/wp-content/uploads/2021/11/CAN_Gateway_Nutzungsinformationen.pdf) bei [WLED SHOP](https://wled.shop/produkt/wladis-can-gateway/) kaufen. Kostet 45,90 € + Versand.
-2) Sobald das Board geliefert ist, über USB Schnittstelle mit Strom versorgen (5V/1A Ladegerät oder am PC/Laptop).
-3) CAN-Gateway development Board erzeugt ein Access Point mit dem Namen "cangateway" und Password "000999555". 
+1) [CAN-Gateway Entwicklungsboard](http://wled.shop/wp-content/uploads/2021/11/CAN_Gateway_Nutzungsinformationen.pdf) bei [WLED SHOP](https://wled.shop/produkt/wladis-can-gateway/) kaufen. Kostet 45,90 € + Versand.
+2) Sobald das Entwicklungsboard geliefert ist, über USB Schnittstelle mit Strom versorgen (5V/1A Ladegerät oder am PC/Laptop).
+3) CAN-Gateway Entwicklungsboard erzeugt ein Access Point mit dem Namen "cangateway" und Password "000999555". 
 4) PC/Laptop mit diesem Access Point verbinden. Es wird automatisch das WEB-Interface von dem Board geöffnet. Hier können Sie die WLAN MAC Adresse ablesen. Diese brauchen Sie im nächsten Schritt.
-5) In [MyHome-Control Shop](https://shop.myhome-control.de) CAN-Gateway Software kaufen. Kostet 119,- €. Damit Sie die Software bekommen, müssen sie die im vorherigen Schritt ermittelte MAC Adressse dem Verkäufer per Email mitteilen. Sie bekommen dann eine .bin  Datei. Diese können Sie im nächsten Schritt auf dem CAN-Gateway development board installieren.
+5) In [MyHome-Control Shop](https://shop.myhome-control.de) CAN-Gateway Software kaufen. Kostet 119,- €. Damit Sie die Software bekommen, müssen sie die im vorherigen Schritt ermittelte MAC Adressse dem Verkäufer per Email mitteilen. Sie bekommen dann eine .bin  Datei. Diese können Sie im nächsten Schritt auf dem CAN-Gateway Entwicklungsboard installieren.
 6) CAN-Gateway development Board wieder über USB Schnittstelle mit Strom versorgen (5V/1A Ladegerät oder am PC/Laptop). CAN-Gateway development Board erzeugt wie gewohnt ein Access Point mit dem Namen "cangateway" und Password "000999555". PC/Laptop mit diesem Access Point verbinden. Nun können Sie über WEB-Interface die erhaltene .bin Datei auf CAN-Gateway laden.
-7) Fertig! Sie können nun mit der [Erstinbetriebnahme der CAN-Gateways](https://github.com/wladwnt/CAN-Gateway/wiki/Inbetriebnahme) beginnen.
+7) Fertig! Sie können nun mit der [Erstinbetriebnahme des CAN-Gateways](https://github.com/wladwnt/CAN-Gateway/wiki/Inbetriebnahme) beginnen.
