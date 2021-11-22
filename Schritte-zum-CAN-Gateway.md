@@ -1,5 +1,5 @@
 CAN-Gateway ist ein Projekt aus Do-It-Yourself Bereich, deswegen gibt es kein fertiges CAN-Gateway Gerät. Sie können aber sich ein bauen. Am einfachsten (ohne spezielle Kenntnisse) geht es wie folgt:
-1) [CAN-Gateway Entwicklungsboard](http://wled.shop/wp-content/uploads/2021/11/CAN_Gateway_Nutzungsinformationen.pdf) bei [WLED SHOP](https://wled.shop/produkt/wladis-can-gateway/) kaufen. Kostet 45,90 € + Versand.
+1) [CAN-Gateway Entwicklungsboard](http://wled.shop/wp-content/uploads/2021/11/CAN_Gateway_Nutzungsinformationen.pdf) bei [WLED SHOP](https://wled.shop/produkt/wladis-can-gateway/) kaufen. Kostet 45,90 € + Versand. (CAN-Gateway Entwicklungsboard ist im Prinzip nur ein Stück Hardware und hat im Lieferzustand keine funktionale Software, nur ein WEB-Interafce für Softwareinstallation)
 2) Sobald das Entwicklungsboard geliefert ist, über USB Schnittstelle mit Strom versorgen (5V/1A Ladegerät oder am PC/Laptop).
 3) CAN-Gateway Entwicklungsboard erzeugt ein Access Point mit dem Namen "cangateway" und Password "000999555". 
 4) PC/Laptop mit diesem Access Point verbinden. Es wird automatisch das WEB-Interface von dem Board geöffnet. Hier können Sie die WLAN MAC Adresse ablesen. Diese brauchen Sie im nächsten Schritt.
