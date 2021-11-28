@@ -1,4 +1,8 @@
-## on Windows
+## Option 1 (recommended): CAN-Gateway web flasher (mit Google Chrome oder Microsoft Edge)
+
+https://wladwnt.github.io/
+
+## Option 2: on Windows with CAN-Gateway flasher
 
 The easiest way is to use the new CAN-Gateway Flasher (based on ESPHome Flasher):
 1) Download [CANGateway_Flasher.exe](https://raw.githubusercontent.com/wladwnt/CAN-Gateway/master/Software/Version28/CANGateway-Flasher.exe)
@@ -12,5 +16,5 @@ The easiest way is to use the new CAN-Gateway Flasher (based on ESPHome Flasher)
 1) CANGateway_Flasher.exe will be recognized as containing generic Malware/Trojan by most of antivirus programs. This is false-positive, the issues is well known: it is written in python and uses PyInstaller to make executable. Unfortunately, PyInstaller is also used by many malware makers. If you have any doubts please use another method described in operating manual PDF file (using ESP32 Download Tool or esptool) or check the CANGateway_Flasher.exe online, for example at https://opentip.kaspersky.com/. or you can try installable version of CANGateway Flasher: [CANGatewayFlasherSetup.exe](https://raw.githubusercontent.com/wladwnt/CAN-Gateway/master/Software/Version28/CANGatewayFlasherSetup.exe).
 3) Your PC/Laptop must have access to the internet since CANGateway_Flasher.exe will download CAN-Gateway firmware from Github.
 
-## on Windows, MacOS, Linux
+## Option 3: on Windows, MacOS, Linux
 ESP32 Download Tool by Espressif or esptool.py can be used. More details in operating manual: [Operating_manual.pdf](https://raw.githubusercontent.com/wladwnt/CAN-Gateway/master/Operating_manual.pdf)
