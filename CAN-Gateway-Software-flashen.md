@@ -2,7 +2,7 @@
 
 Wewnn man ein CAN-Gateway Board selbst aufgebaut oder ein Olimex ESP32-EVB Board erworben hat und möchste darauf eine Demo-Version der CAN-Gateway Software flashen, dann geht man wie folgt vor:
 
-## Option 1: CAN-Gateway Web Flasher (mit Google Chrome oder Microsoft Edge)
+## Option 1 (empfohlen): CAN-Gateway Web Flasher (mit Google Chrome oder Microsoft Edge)
 
 https://wladwnt.github.io/
 
