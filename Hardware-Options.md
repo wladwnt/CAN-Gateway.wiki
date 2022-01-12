@@ -13,8 +13,6 @@ This is the recommended option. [The datasheet can be found there](http://wled.s
 
 This board is specially developed for CAN-Gateway software.
 
-Currently I am selling my second CAN-Gateway board including full SW version for **129 €**: [zu Ebay Kleinanzeigen](https://www.ebay-kleinanzeigen.de/s-anzeige/can-gateway-hoval-toptronic-r-tte-geraete-in-smarthome-connect/1799131510-168-16390) or just contact me via cangateway@gmx.de
-
 <img src="https://github.com/wladwnt/CAN-Gateway/blob/master/KiCAD/Version5/HW_V5_Pic.jpg" width="500" />
 
 Schematics / layout: [CAN-Gatewax HW V5](https://github.com/wladwnt/CAN-Gateway/tree/master/KiCAD/Version5)
