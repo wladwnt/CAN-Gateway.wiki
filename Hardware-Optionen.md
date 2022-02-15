@@ -3,12 +3,19 @@
 CAN-Gateway Software läuft auf einem speziellen Mikrocontroller-Board. Dabei gibt es drei Optionen:
 
 * Empfohlen: [CAN-Gateway development board](http://wled.shop/wp-content/uploads/2021/11/CAN_Gateway_Nutzungsinformationen.pdf), zu kaufen z.B. bei [WLED SHOP](https://wled.shop/produkt/wladis-can-gateway/) für 45,90 € (inkl. Gehäuse) zzgl. Versand
+* Empfohlen: [CAN-Gateway Basis-Board (ohne uC)](https://shop.myhome-control.de/CAN-Gateway-Basis-Board-ohne-ESP32-uC/HW10001.2) + ESP32 DevKit board (diverse Anbieter)
 * [CAN-Gateway Board V5](#can-gateway-board-v5) zum selber bauen
 * [Olimex ESP32-EVB(-EA) Board](#olimex-esp32-evb-ea-board)
 
 ## CAN-Gateway development board
 
 Das ist die empfohlene Variante. [Hier findet man das Produktdatenblatt](http://wled.shop/wp-content/uploads/2021/11/CAN_Gateway_Nutzungsinformationen.pdf). Die CAN-Gateway Software kann auf diesem Board sehr leicht mit weniger Klicks ohne spezielle Kenntnisse installiert werden. Das Board hat eine Ethernet Schnittstelle, "Plug-and-Play" CAN RJ45 Schnittstellen, Mikro-SD Slot, USB Interface, Gehäuse, DIP-Schalter für CAN-Terminierung. Also nur Vorteile :) Achtung: Zusatz-CAN-Interface bei diesem Board ist per default nicht bestückt: also spezieller BG02E Interface nur mit Zusatzbestückung möglich!
+
+
+## CAN-Gateway Basis-Board (ohne uC) + ESP32 DevKit board
+
+Das ist eine weitere empfohlene Option. Zu kaufen in [meinem Shop](https://shop.myhome-control.de/CAN-Gateway-Basis-Board-ohne-ESP32-uC/HW10001.2). Zusätzlich wird ein ESP32 DevKit Board (30-Pin-Variante, diverse Anbieter) benötigt. Das Board verfügt über eine Ethernet-Schnittstelle, „Plug-and-Play“ CAN RJ45-Schnittstellen, Micro-SD-Slot, USB-Buchse (nur zur Stromversorgung, keine Daten, Datenschnittstelle über ESP32 DevKit Board!), Gehäuse, DIP-Schalter für CAN-Terminierung . Zusatzausstattung für die zweite CAN-Schnittstelle ist gegen Aufpreis erhältlich (nur relevant für BG02E-Schnittstelle). Die SW-Variante ist die gleiche wie beim CAN-Gateway-Entwicklungsboard von wled.shop.
+
 
 ## CAN-Gateway Board V5
 
