@@ -1,13 +1,19 @@
 # Hardware options
 
 CAN-Gateway sofware is running on a special microcontroller board. Thereby there are three options:
-* recommended: [CAN-Gateway development board](http://wled.shop/wp-content/uploads/2021/11/CAN_Gateway_Nutzungsinformationen.pdf), is sold at [WLED SHOP](https://wled.shop/produkt/wladis-can-gateway/) for 45,90 € (incl. enclosure) plus shipment costs.
+* Recommended: [CAN-Gateway development board](http://wled.shop/wp-content/uploads/2021/11/CAN_Gateway_Nutzungsinformationen.pdf), is sold at [WLED SHOP](https://wled.shop/produkt/wladis-can-gateway/) for 45,90 € (incl. enclosure) plus shipment costs.
+* Recommended: [CAN-Gateway Basis-Board (without uC)](https://shop.myhome-control.de/CAN-Gateway-Basis-Board-ohne-ESP32-uC/HW10001.2) + ESP32 DevKit board (available at various seller on the market)
 * [CAN-Gateway Board V5](#can-gateway-board-v5)
 * [Olimex ESP32-EVB(-EA) Board](#olimex-esp32-evb-ea-board)
 
 ## CAN-Gateway development board
 
 This is the recommended option. [The datasheet can be found there](http://wled.shop/wp-content/uploads/2021/11/CAN_Gateway_Nutzungsinformationen.pdf). The CAN-Gateway software can be installed on this board with a just few clicks. No special software skills are required. This board has ethernet interface, "plug-and-play" CAN RJ45 interfaces, micro SD card slot, USB interface, enclosure. Attention! The additional CAN interface on this board is not equipped as standard: a special BG02E interface is only possible with additional components soldered!
+
+## 3.2	CAN-Gateway Basis-Board (ohne uC)
+
+This is another recommended option. Can be purchased in [my shop](https://shop.myhome-control.de/CAN-Gateway-Basis-Board-ohne-ESP32-uC/HW10001.2). In addition, an ESP32 DevKit Board (30-pin version, various suppliers) is required. The board has an Ethernet interface, "Plug-and-Play" CAN RJ45 interfaces, micro-SD slot, USB socket (only for power supply, no data, data interface via ESP32 DevKit Board!), housing, DIP switch for CAN termination. Additional equipment for the second CAN interface is available for a surcharge (only relevant for BG02E interface). The SW variant is the same as for the CAN gateway development board from wled.shop. Enclosure is available additionally.
+
 
 ## CAN-Gateway Board V5
 
