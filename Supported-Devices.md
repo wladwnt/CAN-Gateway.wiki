@@ -4,6 +4,7 @@ Basically all "ToopTronic E&reg;" based devices are supported:
 <summary>Supported devcies (examples, the list is not complete)</summary>
 <br> HomeVent&reg; comfort FR (201-301) (all with "1" at the end of the model number)
 <br> HomeVent&reg; comfort FRT (251-451) (all with "1" at the end of the model number)
+<br> HomeVent&reg; ER (250-400)
 <br> All following devices with TopTronic E&reg; controller:
 <br> UltraSource&reg; B comfort C (8 - 17)
 <br> UltraSource&reg; B compact C (8,11/200)
