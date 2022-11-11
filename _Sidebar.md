@@ -19,4 +19,5 @@
 * [How to flash the software](Flash-CAN-Gateway-Software)
 * [Supported devices](Supported-Devices)
 * [NOT supported devices](Unsupported-Devices)
+* [Supported datapoints](Datapoints)
 * [Limitations of the demo version](Demo-Version)
