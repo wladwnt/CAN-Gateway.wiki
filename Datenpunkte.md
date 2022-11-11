@@ -8,3 +8,5 @@ Folgende Quellen beinhalten Informationen, welche Datenpunkte es generell gibt (
 * [TTE-MWA (Messmodul) CST Instructions](https://www.hoval.co.uk/zoolu-website/media/document/17406/4214445-02_-_CST_instruction_-_TopTronic_E_MWA__module_%28measured_value%29.PDF) von Hoval (in English)
 * [TTE-SOL (Solar) CST Instructions](https://www.hovalpartners.com/zoolu-website/media/document/15445/Solar+module+manual) von Hoval (in English)
 * [TTE-FW (Fernwärme) CST Instructions](https://www.hoval.co.uk/zoolu-website/media/document/18289/4214513-02_-_CST_instructions_-_TopTronic_T_FW_district_heating_module.pdf) von Hoval (in English)
+
+Diese Links wurden durch Suche im Internet gefunden und führen zu Hoval eigenen WEB-Seiten. Eventuell finden Sie mehr mit Suchbegriffen wie "Hoval KDT Anleitung" oder "Hoval CST Instructions".
