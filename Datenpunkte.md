@@ -10,4 +10,4 @@ Folgende Quellen beinhalten Informationen, welche Datenpunkte es generell gibt (
 * [TTE-FW (Fernwärme) CST Instructions](https://www.hoval.co.uk/zoolu-website/media/document/18289/4214513-02_-_CST_instructions_-_TopTronic_T_FW_district_heating_module.pdf) von Hoval (in English)
 * [TTE-GLT (Analoge Erweiterung) CST Instructions](https://www.hoval.co.uk/zoolu-website/media/document/17404/4214174-00_-_CST_instructions_-_TopTronic_E_GLT_module.PDF) von Hoval (in English)
 
-These links were found by searching the Internet and lead to Hoval's own web pages. You may find more with search terms such as "Hoval CST Instructions".
+Diese Links wurden durch Internet Suche gefunden und führen zu Hoval eigener Webseite. Sie finden evtl. mehr mit Suchbegriffen wie "Hoval KDT Anleitung" oder "Hoval CST Instructions".
