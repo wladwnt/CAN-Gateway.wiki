@@ -9,4 +9,4 @@ The following sources contain information about which data points are generally 
 * [TTE-SOL (solar) CST Instructions](https://www.hovalpartners.com/zoolu-website/media/document/15445/Solar+module+manual) by Hoval
 * [TTE-FW (district heating) CST Instructions](https://www.hoval.co.uk/zoolu-website/media/document/18289/4214513-02_-_CST_instructions_-_TopTronic_T_FW_district_heating_module.pdf) by Hoval
 
-
+These links were found by searching the Internet and lead to Hoval's own web pages. You may find more with search terms such as "Hoval CST Instructions".
