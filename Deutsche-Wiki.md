@@ -9,5 +9,6 @@
 7. [Welche Geräte werden unterstützt?](Unterstützte-Geräte)
 8. [Welche Geräte werden NICHT unterstützt?](Nicht-Unterstützte-Geräte)
 9. [Welche Einschränkungen hat die DEMO Version der CAN-Gateway Software?](Demo-Version-Deutsch)
+10. [Welche Datenpunkte (Parameter) kann CAN-Gateway aus TopTronic-E Geräten auslesen](Datenpunkte)
 
 Mehr Details findet man in [Bedienungsanleitung.pdf](https://raw.githubusercontent.com/wladwnt/CAN-Gateway/master/Bedienungsanleitung.pdf)
