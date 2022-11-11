@@ -8,5 +8,6 @@ The following sources contain information about which data points are generally 
 * [TTE-MWA (measurement module) CST Instructions](https://www.hoval.co.uk/zoolu-website/media/document/17406/4214445-02_-_CST_instruction_-_TopTronic_E_MWA__module_%28measured_value%29.PDF) by Hoval
 * [TTE-SOL (solar) CST Instructions](https://www.hovalpartners.com/zoolu-website/media/document/15445/Solar+module+manual) by Hoval
 * [TTE-FW (district heating) CST Instructions](https://www.hoval.co.uk/zoolu-website/media/document/18289/4214513-02_-_CST_instructions_-_TopTronic_T_FW_district_heating_module.pdf) by Hoval
+* [TTE-GLT (Analog extension) CST Instructions](https://www.hoval.co.uk/zoolu-website/media/document/17404/4214174-00_-_CST_instructions_-_TopTronic_E_GLT_module.PDF) von Hoval (in English)
 
 These links were found by searching the Internet and lead to Hoval's own web pages. You may find more with search terms such as "Hoval CST Instructions".
