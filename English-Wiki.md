@@ -9,5 +9,6 @@
 7. [What devices are supported?](Supported-Devices)
 8. [What devices are NOT supported?](Unsupported-Devices)
 9. [What limitations does the demo version have?](Demo-Version)
+10. [What Datapoints are supported?](Datapoints)
 
 More info in detailed operating manual: [Operating_manual.pdf](https://raw.githubusercontent.com/wladwnt/CAN-Gateway/master/Operating_manual.pdf)
