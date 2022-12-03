@@ -14,7 +14,7 @@ Das ist die empfohlene Variante. [Hier findet man das Produktdatenblatt](http://
 
 ## CAN-Gateway Basis-Board (ohne uC) + ESP32 DevKit board
 
-Das ist eine weitere empfohlene Option. Zu kaufen in [meinem Shop](https://shop.myhome-control.de/CAN-Gateway-Basis-Board-ohne-ESP32-uC/HW10001.2). Zusätzlich wird ein ESP32 DevKit Board (30-Pin-Variante, diverse Anbieter) benötigt. Das Board verfügt über eine Ethernet-Schnittstelle, „Plug-and-Play“ CAN RJ45-Schnittstellen, Micro-SD-Slot, USB-Buchse (nur zur Stromversorgung, keine Daten, Datenschnittstelle über ESP32 DevKit Board!), Gehäuse, DIP-Schalter für CAN-Terminierung . Zusatzausstattung für die zweite CAN-Schnittstelle ist gegen Aufpreis erhältlich (nur relevant für BG02E-Schnittstelle). Die SW-Variante ist die gleiche wie beim CAN-Gateway-Entwicklungsboard von wled.shop. Passendes Gehäuse wird auch zusätzlich angeboten.
+Das ist eine weitere empfohlene Option. Zu kaufen in [meinem Shop](https://shop.myhome-control.de/CAN-Gateway-Basis-Board-ohne-ESP32-uC/HW10001.2). Zusätzlich wird ein ESP32 DevKit Board (30-Pin-Variante, diverse Anbieter) benötigt. Das Board verfügt über eine Ethernet-Schnittstelle, „Plug-and-Play“ CAN RJ45-Schnittstellen, Micro-SD-Slot, USB-Buchse (nur zur Stromversorgung, keine Daten, Datenschnittstelle über ESP32 DevKit Board!), Gehäuse, DIP-Schalter für CAN-Terminierung. Zusatzausstattung für die zweite CAN-Schnittstelle ist gegen Aufpreis erhältlich (nur relevant für BG02E-Schnittstelle). Die SW-Variante ist die gleiche wie beim CAN-Gateway-Entwicklungsboard von wled.shop. Passendes Gehäuse wird auch zusätzlich angeboten.
 
 ## CAN-Gateway Board V5
 
