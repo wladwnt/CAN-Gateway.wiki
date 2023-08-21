@@ -10,5 +10,6 @@
 8. [What devices are NOT supported?](Unsupported-Devices)
 9. [What limitations does the demo version have?](Demo-Version)
 10. [What Datapoints are supported?](Datapoints)
+11. [Integration in Home Assistant / OpenHab / ioBroker / Loxone](Integrations-in-systems)
 
 More info in detailed operating manual: [Operating_manual.pdf](https://raw.githubusercontent.com/wladwnt/CAN-Gateway/master/Operating_manual.pdf)
