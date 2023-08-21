@@ -1,0 +1,1 @@
+The integration of CAN-Gateway into popular home automation systems (Home Assistant, ioBroker, OpenHab, Loxone) is detailed described in OperatingManula.pdf, chapters 32-35.
