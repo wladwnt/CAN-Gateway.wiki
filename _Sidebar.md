@@ -21,5 +21,5 @@
 * [Supported devices](Supported-Devices)
 * [NOT supported devices](Unsupported-Devices)
 * [Supported datapoints](Datapoints)
-* [INtegration in Home Assistant/ioBroker/OpenHab/Loxone](Integrations in systems)
+* [INtegration in Home Assistant/ioBroker/OpenHab/Loxone](Integrations-in-systems)
 * [Limitations of the demo version](Demo-Version)
