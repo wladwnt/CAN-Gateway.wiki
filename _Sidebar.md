@@ -8,7 +8,7 @@
 * [Unterstützte Geräte](Unterstützte-Geräte)
 * [Nicht unterstützte Geräte](Nicht-Unterstützte-Geräte)
 * [Unterstützte Datenpunkte](Datenpunkte)
-* [Einbindung in Home Assistant/ioBroker/OpenHab/Loxone](Integration in Systeme)
+* [Einbindung in Home Assistant/ioBroker/OpenHab/Loxone](Integration-in-Systeme)
 * [DEMO Version](Demo-Version-Deutsch)
 
 [English Wiki](English-Wiki)
