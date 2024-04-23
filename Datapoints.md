@@ -3,6 +3,9 @@ The following generally applies: all data points that YOU can see in your Hoval 
 The following sources contain information about which data points are generally available (external references!):
 
 * [Excel lst by Hoval](http://www.hoval.com/misc/TTE/TTE-GW-Modbus-datapoints.xlsx): datapoints available also by hoval own modbus gateway
+
+The following sources are not available any more and I couldn't find any copies that were legal and could be linked there:
+
 * [TTE-WEZ (heat generator) CST Instructions]( https://www.hoval.co.uk/zoolu-website/media/document/18288/4213320-02_-_CST_instructions_-_TopTronic_T_WEZ_basic_hear_generator_module.PDF) by Hoval
 * [TTE-HK/WW (heating circuit/warm water) CST Instructions](https://www.hoval.co.uk/zoolu-website/media/document/17407/4214453-00_-_CST_instructions_-_TopTronic_E_HK_WW_heating_circuit_-_hot_water_module.PDF) by Hoval
 * [TTE-MWA (measurement module) CST Instructions](https://www.hoval.co.uk/zoolu-website/media/document/17406/4214445-02_-_CST_instruction_-_TopTronic_E_MWA__module_%28measured_value%29.PDF) by Hoval
