@@ -2,7 +2,7 @@
 
 CAN-Gateway Software läuft auf einem speziellen Mikrocontroller-Board. Dabei gibt es drei Optionen:
 
-* Empfohlen: [CAN-Gateway development board](http://wled.shop/wp-content/uploads/2021/11/CAN_Gateway_Nutzungsinformationen.pdf), zu kaufen z.B. bei [WLED SHOP](https://wled.shop/produkt/wladis-can-gateway/) für 45,90 € (inkl. Gehäuse) zzgl. Versand
+* Empfohlen: [CAN-Gateway development board](http://wled.shop/wp-content/uploads/2021/11/CAN_Gateway_Nutzungsinformationen.pdf), zu kaufen z.B. bei [WLED SHOP](https://wled.shop/produkt/wladis-can-gateway/) für 45,90 € (inkl. Gehäuse) zzgl. Versand (weltweit) oder bei [MyHome-Control Shop](https://shop.myhome-control.de/CAN-Gateway-development-board/HW10018) (Gehäuse separat verfügbar, Versand innerhalb Deutschland).
 * [CAN-Gateway Board V5](#can-gateway-board-v5) zum selber bauen
 * [Olimex ESP32-EVB(-EA) Board](#olimex-esp32-evb-ea-board)
 
