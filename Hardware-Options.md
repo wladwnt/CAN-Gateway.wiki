@@ -1,7 +1,7 @@
 # Hardware options
 
 CAN-Gateway sofware is running on a special microcontroller board. Thereby there are three options:
-* Recommended: [CAN-Gateway development board](http://wled.shop/wp-content/uploads/2021/11/CAN_Gateway_Nutzungsinformationen.pdf), is sold at [WLED SHOP](https://wled.shop/produkt/wladis-can-gateway/) for 45,90 € (incl. enclosure) plus shipment costs (worldwide delivery). Also available at [MyHome-Control Shop](https://shop.myhome-control.de/CAN-Gateway-development-board/HW10018) (housing available separately, Shipment only in Germany).
+* Recommended: [CAN-Gateway development board](http://wled.shop/wp-content/uploads/2021/11/CAN_Gateway_Nutzungsinformationen.pdf), is sold at [WLED SHOP](https://wled.shop/produkt/wladis-can-gateway/) for 45,90 € (incl. enclosure) plus shipment costs (worldwide delivery). Also available at [MyHome-Control Shop](https://shop.myhome-control.de/CAN-Gateway-development-board/HW10018) (housing available separately, shipment only in Germany).
 * [CAN-Gateway Board V5](#can-gateway-board-v5)
 * [Olimex ESP32-EVB(-EA) Board](#olimex-esp32-evb-ea-board)
 
