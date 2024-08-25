@@ -1,6 +1,6 @@
 The following generally applies: all data points that YOU can see in your Hoval Touch Operating Module in the "Service" menu (in all user levels 0 to 7) and all data points that can be found in documents linked below can also be read out by CAN-Gateway software. Some of them are "preconfigured" in the CAN-Gateway, others you may have to configure yourself. How to do it is described in the [Operating_manual.pdf](https://raw.githubusercontent.com/wladwnt/CAN-Gateway/master/Operating_manual.pdf), chapters 7 and 10.
 
-NEW since August 2024: Our [Online Services](https://can-gateway.myhome-control.de/api/) now include an expanded database with thousands of parameters. Full version of the CAN-Gateway software includes full access to it.
+NEW since August 2024: Our [Online Services](https://can-gateway.myhome-control.de/api/services.php?lng=en) now include an expanded database with thousands of parameters. Full version of the CAN-Gateway software includes full access to it.
 
 The following sources contain information about which data points are generally available (external references!):
 
