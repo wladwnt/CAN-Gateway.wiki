@@ -1,5 +1,7 @@
 Grundsätzlich gilt: alle Datenpunkte, die Sie in Ihrem Hoval Touch Bedienmodul im Menu „Service“ sehen können (in allen UserLevels 0 bis 7) und alle Datenpunkte, die unten in verlinkten Dokumenten zu finden sind, kann CAN-Gateway Software grundsätzlich auch auslesen. Einige davon sind im CAN-Gateway „vorkonfiguriert“, andere müssen Sie ggf. selbst konfigurieren. Wie man es genau macht ist in der [Bedienungsanleitung.pdf](https://raw.githubusercontent.com/wladwnt/CAN-Gateway/master/Bedienungsanleitung.pdf), Kapitel 7 und 10 beschrieben.
 
+NEU seit August 2024: Unsere [Online Services](https://can-gateway.myhome-control.de/api/) beinhalten jetzt eine erweiterte Datenbank mit tausenden von Parametern. Vollversion der CAN-Gateway Software beinhaltet einen Vollzugriff darauf.
+
 Folgende Quellen beinhalten Informationen, welche Datenpunkte es generell gibt (externe Links!):
 
 * [Excel Liste von Hoval](http://www.hoval.com/misc/TTE/TTE-GW-Modbus-datapoints.xlsx) zu Datenpunkten, die auch über Hoval eigenes Modbus Gateway zugänglich sind
