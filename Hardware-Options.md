@@ -9,7 +9,7 @@ CAN-Gateway sofware is running on a special microcontroller board. Thereby there
 
 This is the recommended option. [The datasheet can be found there](http://wled.shop/wp-content/uploads/2021/11/CAN_Gateway_Nutzungsinformationen.pdf). The CAN-Gateway software can be installed on this board with a just few clicks. No special software skills are required. This board has ethernet interface, "plug-and-play" CAN RJ45 interfaces, micro SD card slot, USB interface, enclosure. Attention! The additional CAN interface on this board is not equipped as standard: a special BG02E interface (for HomeVents with simple control module) is only possible with additional components soldered! This option is available at [MyHome-Control Shop](https://shop.myhome-control.de/CAN-Gateway-development-board/HW10018)
 
-<img src="https://github.com/wladwnt/CAN-Gateway/blob/master/img/CAN_DEV_BOARD_4.jpg" width="500" />
+<img src="https://github.com/wladwnt/CAN-Gateway/blob/master/img/CAN_DEV_BOARD_4.jpg" width="700" />
 
 ## CAN-Gateway Board V5
 
