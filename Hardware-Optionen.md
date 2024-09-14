@@ -10,6 +10,7 @@ CAN-Gateway Software läuft auf einem speziellen Mikrocontroller-Board. Dabei gi
 
 Das ist die empfohlene Variante. [Hier findet man das Produktdatenblatt](http://wled.shop/wp-content/uploads/2021/11/CAN_Gateway_Nutzungsinformationen.pdf). Zu kaufen z.B. bei [WLED SHOP](https://wled.shop/produkt/wladis-can-gateway/) für 45,90 € (inkl. Gehäuse) zzgl. Versand. Die CAN-Gateway Software kann auf diesem Board sehr leicht mit weniger Klicks ohne spezielle Kenntnisse installiert werden. Das Board hat eine Ethernet Schnittstelle, "Plug-and-Play" CAN RJ45 Schnittstellen, Mikro-SD Slot, USB Interface, Gehäuse, DIP-Schalter für CAN-Terminierung. Also nur Vorteile :) Achtung: Zusatz-CAN-Interface bei diesem Board ist per default nicht bestückt: also spezieller BG02E Interface (für HomeVents mit Drehregler-Bedienpanel) nur mit Zusatzbestückung möglich! (verfügbar bei [MyHome-Control Shop](https://shop.myhome-control.de/CAN-Gateway-development-board/HW10018))
 
+<img src="https://github.com/wladwnt/CAN-Gateway/blob/master/img/CAN_DEV_BOARD_4.jpg" width="500" />
 
 ## CAN-Gateway Board V5
 
