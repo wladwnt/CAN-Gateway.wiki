@@ -3,6 +3,7 @@
 * [Wie funktioniert es?](Wie-funktioniert-CAN-Gateway)
 * [Zum CAN-Gateway in 7 Schritten](Schritte-zum-CAN-Gateway)
 * [Welche Hardware brauche ich?](Hardware-Optionen)
+* [CAN-Bus Verbindung](CAN-Bus-Verbindung)
 * [Inbetriebnahme](Inbetriebnahme)
 * [Software flashen](CAN-Gateway-Software-flashen)
 * [Unterstützte Geräte](Unterstützte-Geräte)
