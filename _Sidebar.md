@@ -17,6 +17,7 @@
 * [How does it work?](How-does-CAN-Gateway-work)
 * [7 steps to CAN-Gateway](Steps-to-CAN-Gateway)
 * [Hardware options](Hardware-Options)
+* [CAN bus connection](CAN-bus-connection)
 * [First usage](First-Usage)
 * [How to flash the software](Flash-CAN-Gateway-Software)
 * [Supported devices](Supported-Devices)
