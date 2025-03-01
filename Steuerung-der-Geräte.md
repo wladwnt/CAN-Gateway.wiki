@@ -7,7 +7,7 @@ Die Vorlaufsolltemperatur wird unter anderem aus der Raumsolltemperatur und der 
 
 * Vorgabe der Warmwassersolltemperatur: Das muss in zwei Schritten erfolgen. Zuerst muss man über den Parameter „Betriebswahl Warmwasser“ (ID=5050) den Warmwasserkreis in den Modus „Konstant“ (Wert=4) setzen. In diesem Modus kann dann die Sollwertvorgabe über den Parameter „Normal-Warmwassertemperatur“ (ID=5051) erfolgen.
 
-Für erfahrene Nutzer: Detaillierte Information über die Heizungscharakteristik (Datenpunkt ID, Name):
+**Für erfahrene Nutzer**: Detaillierte Information über die Heizungscharakteristik (Datenpunkt ID, Name):
 * 03000, Room protection temperature
 * 03001, Base point flow temperature heating operation
 * 03002, Energy-saving operation heating limit
