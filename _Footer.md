@@ -1,1 +1,1 @@
-Dr.-Ing. Wladislaw Waag, 2020-2024
+Dr.-Ing. Wladislaw Waag, 2020-2025
