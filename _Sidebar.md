@@ -9,6 +9,7 @@
 * [Unterstützte Geräte](Unterstützte-Geräte)
 * [Nicht unterstützte Geräte](Nicht-Unterstützte-Geräte)
 * [Unterstützte Datenpunkte](Datenpunkte)
+* [Steuerung Heizkreise/Warmwasserkreise/Luftung](Steuerung-der-Geräte)
 * [Einbindung in Home Assistant/ioBroker/OpenHab/Loxone](Integration-in-Systeme)
 * [DEMO Version](Demo-Version-Deutsch)
 
