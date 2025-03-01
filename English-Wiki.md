@@ -11,6 +11,7 @@
 9. [What devices are NOT supported?](Unsupported-Devices)
 10. [What limitations does the demo version have?](Demo-Version)
 11. [What Datapoints are supported?](Datapoints)
-12. [Integration in Home Assistant / OpenHab / ioBroker / Loxone](Integrations-in-systems)
+12. [How do you control the heating/hot water circuits and ventilation?](Control-of-TTE-devices)
+13. [Integration in Home Assistant / OpenHab / ioBroker / Loxone](Integrations-in-systems)
 
 More info in detailed operating manual: [Operating_manual.pdf](https://raw.githubusercontent.com/wladwnt/CAN-Gateway/master/Operating_manual.pdf)
