@@ -11,6 +11,7 @@
 9. [Welche Geräte werden NICHT unterstützt?](Nicht-Unterstützte-Geräte)
 10. [Welche Einschränkungen hat die DEMO Version der CAN-Gateway Software?](Demo-Version-Deutsch)
 11. [Welche Datenpunkte (Parameter) kann CAN-Gateway aus TopTronic-E Geräten auslesen](Datenpunkte)
-12. [Wie integriert man CAN-Gateway in Home Assistant/ioBroker/OpenHab/Loxone](Integration-in-Systeme)
+12. [Wie steuert man die Heizkreise/Warmwasserkreise und die Luftung?](Steuerung-der-Geräte)
+13. [Wie integriert man CAN-Gateway in Home Assistant/ioBroker/OpenHab/Loxone](Integration-in-Systeme)
 
 Mehr Details findet man in [Bedienungsanleitung.pdf](https://raw.githubusercontent.com/wladwnt/CAN-Gateway/master/Bedienungsanleitung.pdf)
