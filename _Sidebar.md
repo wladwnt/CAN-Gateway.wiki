@@ -24,5 +24,6 @@
 * [Supported devices](Supported-Devices)
 * [NOT supported devices](Unsupported-Devices)
 * [Supported datapoints](Datapoints)
+* [Control the heating/hot water circuits and ventilation?](Control-of-TTE-devices)
 * [Integration in Home Assistant/ioBroker/OpenHab/Loxone](Integrations-in-systems)
 * [Limitations of the demo version](Demo-Version)
