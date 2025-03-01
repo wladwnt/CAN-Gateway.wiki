@@ -1,1 +1,1 @@
-Die Einbindung von CAN-Gateway in gängige Hausautomatisierungssysteme (Home Assistant, ioBroker, OpenHab, Loxone) ist detailliert in der [Bedienungsanleitung.pdf](https://raw.githubusercontent.com/wladwnt/CAN-Gateway/master/Bedienungsanleitung.pdf), Kapitel 32-35 beschrieben.
+Die Einbindung von CAN-Gateway in gängige Hausautomatisierungssysteme (Home Assistant, ioBroker, OpenHab, Loxone) ist detailliert in der [Bedienungsanleitung.pdf](https://raw.githubusercontent.com/wladwnt/CAN-Gateway/master/Bedienungsanleitung.pdf), Kapitel 33-36 beschrieben.
