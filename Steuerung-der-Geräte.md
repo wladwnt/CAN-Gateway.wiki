@@ -13,7 +13,7 @@ Die Vorlaufsolltemperatur wird unter anderem aus der Raumsolltemperatur und der 
 
 **Anmerkung zu Wärmeerzeuger** (Funktionsgruppe 10=“Wärmeerzeuger“, Funktionsnummer 1=„Wärmeerzeuger“): Es gibt theoretisch die Möglichkeit, dem Wärmeerzeuger den Sollwert direkt vorzugeben (über Parameter mit ID=9075 „Betriebswahl Wärmeerzeuger“ den Wert auf 4 „Heizen“ setzen, dann optional über Parameter mit ID=9058 „Handbetrieb Leistung Sollwert“ den Sollwert in % der Leistung vorzugeben – bei zweistufigen Wärmeerzeuger bis 49% erste Stufe, bis 100% zwei Stufen – ,  und dann den Sollwert über Parameter mit ID=9020 „Handbetrieb Temperatursollwert“ einstellen). Das wird jedoch für normale Nutzer/gewöhnliche Hausanlagen nicht empfohlen.
 
-### 2) TTE-HV (HomeVent Lüftung): Sollwertvorgabe für Luftfeuchtigkeit und Luftmenge
+### 2. TTE-HV (HomeVent Lüftung): Sollwertvorgabe für Luftfeuchtigkeit und Luftmenge
 Im ersten Schritt schalten Sie die Anlage in Konstantbetrieb (Wert=4) mit dem Parameter „Betriebswahl Lüftung“ (ID=40650, Funktionsgruppe 50=„Luftung“, Funktionsnummer 0=„Luftung“).
 Danach können Sie die Luftmenge mit dem Parameter „Normal-Luftungsmodulation“ (ID=40651) steuern. Die Luftfeuchtigkeit stellt man mit dem Parameter „Feuchte Sollwert“ (ID=40687) ein. Ist die Luftfeuchtigkeit zu hoch, erhöht HomeVent die Luftungsmodulation automatisch, so dass diese real auch über dem eingestellten Wert „Normal-Luftungsmodulation“ liegen kann.
 
