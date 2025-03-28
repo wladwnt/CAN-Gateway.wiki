@@ -7,18 +7,9 @@ The target flow temperature is automatically calculated by the heating controlle
 
 * Specifying the target hot water temperature: This must be done in two steps. First you have to set the hot water circuit to “Constant” mode (value=4) using the “Hot water operation selection” parameter (ID=5050). In this mode, the setpoint can then be specified via the “Normal hot water temperature” parameter (ID=5051).
 
-**For experienced users**: Detailed information about the heating characteristics (data point ID, name):
-* 03000, Room protection temperature
-* 03001, Base point flow temperature heating operation
-* 03002, Energy-saving operation heating limit
-* 03011, Base point outside temperature
-* 03012, Configuration point outside temperature heating operation
-* 03013, Configuration flow temperature
-* 03021, Heating limit normal operation
-* 03051, Normal room temperature or according to time program
-* 03053, Room temperature reference value heating operation or according to time program
-* 07008, Flow temperature limit
-* 07002, Minimum flow temperature
+**For experienced users**: Detailed information about the heating and cooling characteristics:
+<img src="https://can-gateway.myhome-control.de/api/pic/heating_characteristic_en.svg">
+<img src="https://can-gateway.myhome-control.de/api/pic/cooling_characteristic_en.svg">
 
 **Note on heat generator** (Function group 10=“Heat generator”, function number 1=“Heat generator”): There is theoretically the possibility of specifying the setpoint directly to the heat generator (set the value to 4 “Heating” via parameter with ID=9075 “Heat generator operation selection”, then optionally set the setpoint in % of the value via parameter with ID=9058 “Manual mode power setpoint”. Output must be specified - for two-stage heat generators up to 49% first stage, up to 100% two stages - and then set the setpoint via parameter with ID=9020 "Manual mode temperature setpoint"). However, this is not recommended for normal users/ordinary home systems.
 
