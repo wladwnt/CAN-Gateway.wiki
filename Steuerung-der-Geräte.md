@@ -7,18 +7,8 @@ Die Vorlaufsolltemperatur wird unter anderem aus der Raumsolltemperatur und der 
 
 * Vorgabe der Warmwassersolltemperatur: Das muss in zwei Schritten erfolgen. Zuerst muss man über den Parameter „Betriebswahl Warmwasser“ (ID=5050) den Warmwasserkreis in den Modus „Konstant“ (Wert=4) setzen. In diesem Modus kann dann die Sollwertvorgabe über den Parameter „Normal-Warmwassertemperatur“ (ID=5051) erfolgen.
 
-**Für erfahrene Nutzer**: Detaillierte Information über die Heizungscharakteristik (Datenpunkt ID, Name):
-* 03000, Room protection temperature
-* 03001, Base point flow temperature heating operation
-* 03002, Energy-saving operation heating limit
-* 03011, Base point outside temperature
-* 03012, Configuration point outside temperature heating operation
-* 03013, Configuration flow temperature
-* 03021, Heating limit normal operation
-* 03051, Normal room temperature or according to time program
-* 03053, Room temperature reference value heating operation or according to time program
-* 07008, Flow temperature limit
-* 07002, Minimum flow temperature
+**Für erfahrene Nutzer**: Detaillierte Information über die Heizungscharakteristik:
+<img src="https://can-gateway.myhome-control.de/api/pic/heating_characteristic_de.svg">
 
 **Anmerkung zu Wärmeerzeuger** (Funktionsgruppe 10=“Wärmeerzeuger“, Funktionsnummer 1=„Wärmeerzeuger“): Es gibt theoretisch die Möglichkeit, dem Wärmeerzeuger den Sollwert direkt vorzugeben (über Parameter mit ID=9075 „Betriebswahl Wärmeerzeuger“ den Wert auf 4 „Heizen“ setzen, dann optional über Parameter mit ID=9058 „Handbetrieb Leistung Sollwert“ den Sollwert in % der Leistung vorzugeben – bei zweistufigen Wärmeerzeuger bis 49% erste Stufe, bis 100% zwei Stufen – ,  und dann den Sollwert über Parameter mit ID=9020 „Handbetrieb Temperatursollwert“ einstellen). Das wird jedoch für normale Nutzer/gewöhnliche Hausanlagen nicht empfohlen.
 
