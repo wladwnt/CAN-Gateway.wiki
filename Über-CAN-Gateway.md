@@ -1,6 +1,6 @@
 # Was ist CAN-Gateway?
 
-CAN-Gateway ist für die Kommunikation mit der Geräten neuester Generation „TopTronic® E“ der Firma Hoval AG entwickelt (*). Es erlaubt:
+CAN-Gateway ist für die Kommunikation mit der Geräten neuester Generation „TopTronic® E“ (oft haben Bezeichnung "2 - TopTronic E - xxx") der Firma Hoval AG entwickelt (*). Es erlaubt:
 1. **Die Geräte in das Hausautomatisierungssystem einzubinden (z.B.Home Assistant, ioBroker, OpenHAB, Domoticz, Loxone etc.).** Unterstützte Protokolle / Eigenschaften:
     * MQTT Protokoll
     * REST API
